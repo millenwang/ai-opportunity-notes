@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>微信小程序 AI 开发协作指南</title><link rel="stylesheet" href="style.css"></head>
+<body><header class="top"><div class="top-inner"><a class="brand" href="index.html"><span class="mark">A</span>AI 机会实践手册</a><span class="edition">开发实践</span></div></header>
+<main style="max-width:1050px;margin:auto;padding:28px 20px">
+<section class="hero"><div class="eyebrow light">DELIVERY GUIDE</div><h1>微信小程序 AI 开发</h1><p>按交付阶段选择模型，结合规范、测试和人工验收减少返工。</p></section>
+<section><h2>逐阶段对照</h2><p>以下是一般经验判断，具体差距需用同一项目实测。</p>
+<div style="overflow:auto"><table style="border-collapse:collapse;width:100%;text-align:left;background:var(--white)">
+<thead><tr><th>阶段</th><th>较强模型通常更擅长</th><th>一般模型的补强方法</th></tr></thead>
+<tbody>
+<tr><td>需求梳理</td><td>识别隐含约束和异常流程</td><td>提供需求模板、角色与验收清单</td></tr>
+<tr><td>页面设计</td><td>协调多页状态和视觉一致性</td><td>先定组件规范与页面样例</td></tr>
+<tr><td>编码实现</td><td>跨文件修改、复杂逻辑</td><td>拆成小任务，限定接口与文件范围</td></tr>
+<tr><td>后端与权限</td><td>处理身份、数据与边界条件</td><td>服务端校验、最小权限、人工安全复核</td></tr>
+<tr><td>排错</td><td>从多处日志定位根因</td><td>提供复现步骤、错误日志和最小示例</td></tr>
+<tr><td>测试上线</td><td>覆盖复杂边界并整理问题</td><td>测试清单、开发者工具和真机验证</td></tr>
+</tbody></table></div></section>
+<section><h2>推荐协作流程</h2><div class="panel"><ol><li>明确范围、预算、角色、数据和验收标准。</li><li>先制作可演示原型，取得客户确认。</li><li>一般模型负责小范围页面与常规代码，逐项运行测试。</li><li>复杂逻辑、跨文件问题与反复失败任务交给较强模型复核。</li><li>核对登录、权限、数据保护与异常路径。</li><li>在微信开发者工具及真机测试，核对主体、类目、隐私指引与备案要求，由有权限的客户提交审核和发布。</li></ol></div></section>
+<section><h2>能力边界</h2><div class="callout"><p>AI 可以协助需求、代码、测试和排错，无法保证弥补所有模型差距、审核通过或替代真实业务与安全验收。平台权限、客户资质、账号操作和真机结果需要实际核实。</p></div>
+<p>参考 <a href="https://developers.weixin.qq.com/miniprogram/dev/">微信小程序开发文档</a>、<a href="https://developer.cloud.tencent.com/article/2799154">腾讯云开发者社区发布流程</a>。具体要求以微信公众平台当时提示为准。</p></section>
+<a href="index.html">返回手册</a></main></body></html>
